@@ -1,5 +1,3 @@
-# Usage
-
 In order to be able to use the api, you have to call `DisplayUtils#init` in your `Plugin#onEnable` method:
 ```java
 public class MyPlugin extends JavaPlugin {
