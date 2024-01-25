@@ -26,3 +26,15 @@ NPCBuilder builder = new NPCBuilder(
 // add the npc
 NPCUtil.addNPC(builder.build());
 ```
+
+# Remove
+
+To remove an NPC, all you have to do is call `NPCUtil#removeNPC`:
+```java
+NPCUtil.removeNPC("mynpc"); // you have to use the earlier defined identifier here
+```
+The NPC will automatically be removed for all players.
+
+# Other methods
+
+You can also check if an NPC with a specific identifier exists using `NPCUtil#isNPC` or get a set of all identifiers using `NPCUtil#getNPCIdentifiers()`.
