@@ -1,4 +1,4 @@
-# Create
+# Create an NPC
 
 To create an NPC, you first have to adjust it's settings via the `NPCBuilder` and then add it using `NPCUtil#addNPC`:
 ```java
@@ -27,7 +27,7 @@ NPCBuilder builder = new NPCBuilder(
 NPCUtil.addNPC(builder.build());
 ```
 
-# Remove
+# Remove an NPC
 
 To remove an NPC, all you have to do is call `NPCUtil#removeNPC`:
 ```java
