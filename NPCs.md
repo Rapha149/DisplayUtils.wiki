@@ -35,6 +35,6 @@ NPCUtil.removeNPC("mynpc"); // you have to use the earlier defined identifier he
 ```
 The NPC will automatically be removed for all players.
 
-# Other methods
+# Identifier methods
 
 You can also check if an NPC with a specific identifier exists using `NPCUtil#isNPC` or get a set of all identifiers using `NPCUtil#getNPCIdentifiers()`.
