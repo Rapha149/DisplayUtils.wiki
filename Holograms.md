@@ -1,4 +1,4 @@
-# Create
+# Create a hologram
 
 To create a hologram, you first have to adjust it's settings via the `HologramBuilder` and then add it using `HologramUtil#addHologram`:
 ```java
@@ -27,21 +27,30 @@ builder.setPlayerModifier((player, lines) -> {
     return lines;
 });
 
-// here you can call optional methods of the builder to further adjust the settings for your npcs
+// here you can call optional methods of the builder to further adjust the settings for your holograms
 // see the javadoc for explanation of the methods
 
 // add the hologram
 HologramUtil.addHologram(builder.build());
 ```
 
-# Remove
+# Remove a hologram
 
 To remove a hologram, all you have to do is call `HologramUtil#removeHologram`:
 ```java
-HologramUtil.removeHologram("mynpc"); // you have to use the earlier defined identifier here
+HologramUtil.removeHologram("myhologram"); // you have to use the earlier defined identifier here
 ```
 The Hologram will automatically be removed for all players.
 
-# Other methods
+# Update holograms
+
+You can update a hologram by calling `HologramUtil#updateHologram`. This will call the content modifiers and send the new (individual) lines to the players:
+```java
+HologramUtil#updateHologram("myhologram"); // you have to use the earlier defined identifier here
+```
+
+Alternatively, you can also call `HologramUtil#updateHolograms` which will update all holograms.
+
+# Identifier methods
 
 You can also check if a hologram with a specific identifier exists using `HologramUtil#isHologram` or get a set of all identifiers using `HologramUtil#getHologramIdentifiers()`.
